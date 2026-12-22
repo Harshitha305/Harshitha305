@@ -35,6 +35,9 @@ I'm a 2026 Computer Science Engineering graduate who enjoys turning raw data int
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </p>
 
 ### Data Analytics & Visualization
@@ -54,6 +57,7 @@ I'm a 2026 Computer Science Engineering graduate who enjoys turning raw data int
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge"/>
 </p>
 
 **Other Skills:** Data Cleaning, Data Preprocessing, EDA, DAX, Power Query, Financial KPI Analysis, Dashboard Development, Requirements Gathering, System Analysis & Design.
@@ -73,40 +77,8 @@ February 2026 – May 2026
 
 ## 📊 Featured Projects
 
-### 1. AI Agent for Windows Vulnerability & Network Scanning
-*Technologies:* Python, Nmap, psutil, Gemini API
 
-- Developed an AI agent to check Windows systems for security weaknesses.
-- Scanned the network for open ports and running services.
-- Collected system and process details for analysis.
-- Generated easy-to-read findings with suggested fixes.
-  
-🔗 *GitHub:* [https://github.com/Harshitha305/AI-Agent-Based-windows-System.git]
-
-
-### 2. Canteen Management System
-*Technologies:* Java, Swing, JDBC, MySQL
-
-- Developed an application to manage food orders and billing.
-- Added menu management to update items and prices.
-- Stored order and payment records in MySQL.
-- Generated bills with automatic total calculation.
-
-🔗 *GitHub:* [https://github.com/Harshitha305/Canteen-Management.git]
-
-
-### 3. Pharmacy Drug Management System
-*Technologies:* PHP, MySQL, HTML, CSS, JavaScript
-
-- Developed a web application to manage medicine inventory.
-- Enabled adding, updating, searching and deleting drug records.
-- Tracked stock levels and expiry dates.
-- Maintained supplier and sales details.
-
-🔗 *GitHub:* [https://github.com/Harshitha305/Pharmacy-Drug-Management.git]
-
-
-### 4. RetailPulse – Sales & Profitability Analysis
+### 1. RetailPulse – Sales & Profitability Analysis
 **Technologies:** MySQL, Excel, Power BI, DAX, Power Query
 
 - Analyzed 9,994 retail transactions using the Sample Superstore dataset.
@@ -117,7 +89,30 @@ February 2026 – May 2026
 
 🔗 **GitHub:** [https://github.com/Harshitha305/retail-pulse.git]
 
-### 5. FarmFinance – Farm Financial Management System
+
+### 2. AI Agent for Windows Vulnerability & Network Scanning
+*Technologies:* Python, Nmap, psutil, Gemini API
+
+- Developed an AI agent to check Windows systems for security weaknesses.
+- Scanned the network for open ports and running services.
+- Collected system and process details for analysis.
+- Generated easy-to-read findings with suggested fixes.
+  
+🔗 *GitHub:* [https://github.com/Harshitha305/AI-Agent-Based-windows-System.git]
+
+
+### 3. Plant Disease Detection 
+**Technologies:** Python, TensorFlow, React.js, Gemini API, HTML, CSS
+
+- Built a web app that detects plant diseases from leaf images.
+- Used a TensorFlow model to classify the uploaded image.
+- Created the user interface with React.js, HTML and CSS.
+- Integrated the Gemini API to provide disease information and guidance.
+
+🔗 **GitHub:** [View Project](YOUR-REPO-LINK)
+
+
+### 4. FarmFinance – Farm Financial Management System
 **Technologies:** React.js, Node.js, Express.js, MySQL, Python, Pandas, NumPy, Matplotlib, SQLAlchemy
 
 - Developed a full-stack application to track farm income, expenses and transactions.
@@ -125,7 +120,19 @@ February 2026 – May 2026
 - Calculated financial KPIs and analyzed crop-wise profitability.
 - Created monthly visualizations comparing income, expenses and net profit.
 
-🔗 **GitHub:** [https://github.com/snehajalihal/FarmFinance]
+🔗 **GitHub:** [https://github.com/Harshitha305/Farm-Finance.git]
+
+
+### 5. Canteen Management System
+*Technologies:* Java, Swing, JDBC, MySQL
+
+- Developed an application to manage food orders and billing.
+- Added menu management to update items and prices.
+- Stored order and payment records in MySQL.
+- Generated bills with automatic total calculation.
+
+🔗 *GitHub:* [https://github.com/Harshitha305/Canteen-Management.git]
+
 
 
 
