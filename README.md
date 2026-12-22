@@ -23,7 +23,7 @@ I'm a 2026 Computer Science Engineering graduate who enjoys turning raw data int
 - 🌱 Strengthening my DSA and analytics skills
 - 📍 Based in Bengaluru, India
 - 🚀 Open to entry-level Data Analyst and Software roles
-- 📩 Email: **tandleharshitha03@gmail.com*
+- 📩 Email: *tandleharshitha03@gmail.com*
 
 ---
 
@@ -62,37 +62,51 @@ I'm a 2026 Computer Science Engineering graduate who enjoys turning raw data int
 
 ## 💼 Internship Experience
 
-**1. Data Analyst Intern – Cognifyz Technologies**
-*November 2026 – December 2026*
+*Data Science Intern – Take It Smart (Remote)*
+February 2026 – May 2026
 
-- Performed data cleaning, EDA and visualization using Python.
-- Analyzed Bengaluru restaurant data covering ratings, cuisines, pricing and service availability.
-- Identified patterns in online ordering, delivery availability and table bookings.
-- Studied customer reviews, voting patterns and ratings.
-
-**2. Web Development & Data Science Intern – Contriver**
-*February 2026 – May 2026*
-
-- Worked on an Event Management System using Python and Flask.
-- Implemented user authentication and event registration.
-- Developed an admin dashboard with role-based access.
-- Integrated SQLite database operations.
+- Built a Pizza Sales dashboard in Power BI.
+- Created a Best and Worst Sellers page to compare product performance.
+- Designed a Busiest Days page to show ordering patterns.
 
 ---
 
 ## 📊 Featured Projects
 
-### 1. Zomato Restaurant Data Analysis
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn
+### 1. AI Agent for Windows Vulnerability & Network Scanning
+*Technologies:* Python, Nmap, psutil, Gemini API
 
-- Performed EDA on a Bengaluru restaurant dataset.
-- Found that 58.87% of listings offered online ordering.
-- Identified an average rating of 3.72 for restaurants offering online ordering versus 3.66 for those without.
-- Analyzed pricing, restaurant categories, customer reviews and voting patterns.
+- Developed an AI agent to check Windows systems for security weaknesses.
+- Scanned the network for open ports and running services.
+- Collected system and process details for analysis.
+- Generated easy-to-read findings with suggested fixes.
+  
+🔗 *GitHub:* []
 
-🔗 **GitHub:** [https://github.com/snehajalihal/Cognifyz_Data_Analysis.git]
 
-### 2. RetailPulse – Sales & Profitability Analysis
+### 2. Canteen Management System
+*Technologies:* Java, Swing, JDBC, MySQL
+
+- Developed an application to manage food orders and billing.
+- Added menu management to update items and prices.
+- Stored order and payment records in MySQL.
+- Generated bills with automatic total calculation.
+
+🔗 *GitHub:* [View Project](YOUR-REPO-LINK)
+
+
+### 3. Pharmacy Drug Management System
+*Technologies:* PHP, MySQL, HTML, CSS, JavaScript
+
+- Developed a web application to manage medicine inventory.
+- Enabled adding, updating, searching and deleting drug records.
+- Tracked stock levels and expiry dates.
+- Maintained supplier and sales details.
+
+🔗 *GitHub:* [View Project](YOUR-REPO-LINK)
+
+
+### 4. RetailPulse – Sales & Profitability Analysis
 **Technologies:** MySQL, Excel, Power BI, DAX, Power Query
 
 - Analyzed 9,994 retail transactions using the Sample Superstore dataset.
@@ -103,7 +117,7 @@ I'm a 2026 Computer Science Engineering graduate who enjoys turning raw data int
 
 🔗 **GitHub:** [https://github.com/snehajalihal/RetailPulse-Analytics.git]
 
-### 3. FarmFinance – Farm Financial Management System
+### 5. FarmFinance – Farm Financial Management System
 **Technologies:** React.js, Node.js, Express.js, MySQL, Python, Pandas, NumPy, Matplotlib, SQLAlchemy
 
 - Developed a full-stack application to track farm income, expenses and transactions.
@@ -113,25 +127,20 @@ I'm a 2026 Computer Science Engineering graduate who enjoys turning raw data int
 
 🔗 **GitHub:** [https://github.com/snehajalihal/FarmFinance]
 
-### 4. Event Management System
-**Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript
 
-- Implemented user authentication and event registration.
-- Developed an admin dashboard with role-based access.
-- Integrated SQLite for managing event details and user information.
-
-🔗 **GitHub:** [https://github.com/snehajalihal/EventManagementSystem]
 
 ---
 
 ## 📜 Certifications
 
-- Data Analysis Internship Certificate – Cognifyz Technologies
-- Data Science Internship Certificate – Contriver
+- Data Science Internship Certificate – Take It Smart
+- Data Analytics Job Simulation – Deloitte (Forage)
+- SQL (Intermediate) – HackerRank
+- Java (Basic) – HackerRank
+- Python Essentials 1 & 2 – Cisco Networking Academy
 - Data Science for Beginners – Board Infinity
 - Generative AI Certificate – NASSCOM
-- Data Analytics Essentials – Cisco Networking Academy
-- Data Analytics Job Simulation – Deloitte
+- AWS Course Completion – Infosys Springboard
 
 ---
 
@@ -146,12 +155,11 @@ I'm a 2026 Computer Science Engineering graduate who enjoys turning raw data int
 
 ## 🤝 Let's Connect!
 
-I'm always interested in connecting with professionals, learning new technologies and exploring opportunities in Data Analytics.
+I'm always interested in connecting with professionals, learning new technologies and exploring opportunities in Data Analytics & Software Engineer.
 
 <p align="center">
-  <a href="mailto:snehaajalihal@gmail.com">Email Me</a> |
-  <a href="https://www.linkedin.com/in/sneha-jalihal-bbba7031a">LinkedIn</a> |
-  <a href="https://sneha-portfolio-chi-vert.vercel.app/">Portfolio</a>
+  <a href="mailto:tandleharshitha03@gmail.com">Email Me</a> |
+  <a href="https://www.linkedin.com/in/harshitha-tandle-7a00593b6">LinkedIn</a>
 </p>
 
 <p align="center">
