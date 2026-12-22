@@ -6,11 +6,8 @@
   <a href="https://www.linkedin.com/in/harshitha-tandle-7a00593b6">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="">
+  <a href="https://github.com/Harshitha305">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://sneha-portfolio-chi-vert.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=vercel" />
   </a>
 </p>
 
@@ -18,16 +15,15 @@
 
 ## 👩‍💻 About Me
 
-I'm a Computer Science Engineering graduate (2026), passionate about transforming raw data into meaningful insights and actionable business decisions.
+I'm a 2026 Computer Science Engineering graduate who enjoys turning raw data into useful insights and building software that solves real problems.
 
-- 📊 Aspiring Data Analyst with hands-on project experience.
-- 🐍 Skilled in Python, SQL, Excel and Power BI.
-- 📈 Interested in Exploratory Data Analysis, Data Visualization and Business Intelligence.
-- 💼 Completed internships at Cognifyz Technologies and Contriver.
-- 🌱 Continuously improving my analytical and technical skills.
-- 📍 Based in Bengaluru, India.
-- 🚀 Open to entry-level Data Analyst opportunities.
-- 📩 Email: **snehaajalihal@gmail.com**
+- 📊 Aspiring Data Analyst and Software Developer with hands-on project experience
+- 🛠️ Skilled in Python, SQL, Java, Power BI and Excel
+- 💼 Data Science Intern at Take It Smart (Feb–May 2026)
+- 🌱 Strengthening my DSA and analytics skills
+- 📍 Based in Bengaluru, India
+- 🚀 Open to entry-level Data Analyst and Software roles
+- 📩 Email: **tandleharshitha03@gmail.com*
 
 ---
 
