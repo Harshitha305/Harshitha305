@@ -1,12 +1,12 @@
-<h1 align="center">Hi, I'm Sneha J 👋</h1>
+<h1 align="center">Hi, I'm Harshitha Tandle 👋</h1>
 
-<h3 align="center">Entry-Level Data Analyst | Python | SQL | Power BI | Excel</h3>
+<h3 align="center">Entry-Level Data Analyst & Software Engineer | Python | SQL | Java | Power BI | Excel</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sneha-jalihal-bbba7031a">
+  <a href="https://www.linkedin.com/in/harshitha-tandle-7a00593b6">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="https://github.com/snehajalihal">
+  <a href="">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
   </a>
   <a href="https://sneha-portfolio-chi-vert.vercel.app/">
