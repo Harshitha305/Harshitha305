@@ -115,7 +115,7 @@ February 2026 – May 2026
 - Identified a negative aggregate profit at the 30% discount level.
 - Developed interactive Power BI dashboards to communicate business insights.
 
-🔗 **GitHub:** [https://github.com/snehajalihal/RetailPulse-Analytics.git]
+🔗 **GitHub:** [https://github.com/Harshitha305/retail-pulse.git]
 
 ### 5. FarmFinance – Farm Financial Management System
 **Technologies:** React.js, Node.js, Express.js, MySQL, Python, Pandas, NumPy, Matplotlib, SQLAlchemy
