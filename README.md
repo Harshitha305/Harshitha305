@@ -103,7 +103,7 @@ February 2026 – May 2026
 - Tracked stock levels and expiry dates.
 - Maintained supplier and sales details.
 
-🔗 *GitHub:* [View Project](YOUR-REPO-LINK)
+🔗 *GitHub:* [https://github.com/Harshitha305/Pharmacy-Drug-Management.git]
 
 
 ### 4. RetailPulse – Sales & Profitability Analysis
