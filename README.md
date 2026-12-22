@@ -1,148 +1,166 @@
-<h1 align="center">Hi 👋, I'm Harshitha Tandle</h1>
+<h1 align="center">Hi, I'm Sneha J 👋</h1>
 
-<h3 align="center">
-Software Engineer | Data Analyst | AI Enthusiast
-</h3>
+<h3 align="center">Entry-Level Data Analyst | Python | SQL | Power BI | Excel</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=26&pause=1000&color=58A6FF&center=true&width=750&lines=Computer+Science+Graduate;Software+Engineer;Data+Analyst;Java+%7C+Python+%7C+SQL;AI+%7C+Machine+Learning;Power+BI+Developer"/>
+  <a href="https://www.linkedin.com/in/sneha-jalihal-bbba7031a">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/snehajalihal">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://sneha-portfolio-chi-vert.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=vercel" />
+  </a>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-🎓 Computer Science Engineering Graduate (2026)
+I'm a Computer Science Engineering graduate (2026), passionate about transforming raw data into meaningful insights and actionable business decisions.
 
-💡 Software Engineer and Data Analyst passionate about building scalable applications and extracting meaningful insights from data.
-
-🚀 Interested in Backend Development, AI Applications, Data Analytics, and Business Intelligence.
-
-🛠 Skilled in Java, Python, SQL, React.js, MySQL, Power BI, and Data Structures.
-
-📊 Experienced in developing data-driven projects using SQL, Excel, Power BI, and Machine Learning techniques.
-
-🌱 Continuously learning and improving my problem-solving and development skills.
-
----
-
-## 💼 Experience
-
-### Data Science Intern  
-**Take It Smart (OPC)** | Feb 2026 - May 2026
-
-- Worked with SQL queries for data handling, validation, and analysis.
-- Assisted in data processing tasks and collaborated with the team to complete project requirements.
-- Applied analytical techniques to solve real-world data problems.
+- 📊 Aspiring Data Analyst with hands-on project experience.
+- 🐍 Skilled in Python, SQL, Excel and Power BI.
+- 📈 Interested in Exploratory Data Analysis, Data Visualization and Business Intelligence.
+- 💼 Completed internships at Cognifyz Technologies and Contriver.
+- 🌱 Continuously improving my analytical and technical skills.
+- 📍 Based in Bengaluru, India.
+- 🚀 Open to entry-level Data Analyst opportunities.
+- 📩 Email: **snehaajalihal@gmail.com**
 
 ---
 
-# 🛠 Tech Stack
+## 🛠️ Technical Skills
 
-## Programming Languages
-
+### Programming Languages
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,c,javascript,html,css"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
-
-## Development
-
+### Data Analytics & Visualization
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 </p>
 
-
-## Database
-
+### Databases & Tools
 <p>
-<img src="https://skillicons.dev/icons?i=mysql"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
-
-## Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
-</p>
-
-
-## Data Analytics
-
-<p>
-<img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-<img src="https://img.shields.io/badge/DAX-FFB000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
-</p>
+**Other Skills:** Data Cleaning, Data Preprocessing, EDA, DAX, Power Query, Financial KPI Analysis, Dashboard Development, Requirements Gathering, System Analysis & Design.
 
 ---
 
-# 🚀 Featured Projects
+## 💼 Internship Experience
 
+**1. Data Analyst Intern – Cognifyz Technologies**
+*November 2026 – December 2026*
 
-### 🌱 Plant Disease Detection Using AI
+- Performed data cleaning, EDA and visualization using Python.
+- Analyzed Bengaluru restaurant data covering ratings, cuisines, pricing and service availability.
+- Identified patterns in online ordering, delivery availability and table bookings.
+- Studied customer reviews, voting patterns and ratings.
 
-AI-powered application to detect plant diseases from leaf images and provide disease information and treatment recommendations using deep learning.
+**2. Web Development & Data Science Intern – Contriver**
+*February 2026 – May 2026*
 
-
-### 📊 RetailPulse - Sales & Profitability Analysis
-
-Analyzed retail sales data using MySQL, Excel, Power BI, and DAX to identify sales trends, profitability insights, and business performance.
-
-
-### 🍕 Pizza Sales Analysis Dashboard
-
-Performed data analysis using SQL and visualization techniques to understand customer patterns, sales trends, and revenue insights.
-
-
-### 🤖 AI Agent Based Windows System
-
-Developed an AI-based system concept to automate Windows operations and improve user interaction.
-
-
-### 💰 Farm Finance Management System
-
-Application designed to manage financial activities and records for farming operations.
-
+- Worked on an Event Management System using Python and Flask.
+- Implemented user authentication and event registration.
+- Developed an admin dashboard with role-based access.
+- Integrated SQLite database operations.
 
 ---
 
-# 📚 Skills
+## 📊 Featured Projects
 
-- Data Structures & Algorithms
-- Object Oriented Programming
-- Database Management Systems
-- Machine Learning Fundamentals
-- Data Analysis
-- Problem Solving
-- Software Development
+### 1. Zomato Restaurant Data Analysis
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn
 
+- Performed EDA on a Bengaluru restaurant dataset.
+- Found that 58.87% of listings offered online ordering.
+- Identified an average rating of 3.72 for restaurants offering online ordering versus 3.66 for those without.
+- Analyzed pricing, restaurant categories, customer reviews and voting patterns.
+
+🔗 **GitHub:** [https://github.com/snehajalihal/Cognifyz_Data_Analysis.git]
+
+### 2. RetailPulse – Sales & Profitability Analysis
+**Technologies:** MySQL, Excel, Power BI, DAX, Power Query
+
+- Analyzed 9,994 retail transactions using the Sample Superstore dataset.
+- Identified three loss-making subcategories: Tables, Bookcases and Supplies.
+- Discovered approximately $22.4K in combined losses.
+- Identified a negative aggregate profit at the 30% discount level.
+- Developed interactive Power BI dashboards to communicate business insights.
+
+🔗 **GitHub:** [https://github.com/snehajalihal/RetailPulse-Analytics.git]
+
+### 3. FarmFinance – Farm Financial Management System
+**Technologies:** React.js, Node.js, Express.js, MySQL, Python, Pandas, NumPy, Matplotlib, SQLAlchemy
+
+- Developed a full-stack application to track farm income, expenses and transactions.
+- Integrated MySQL with Python for financial data cleaning and validation.
+- Calculated financial KPIs and analyzed crop-wise profitability.
+- Created monthly visualizations comparing income, expenses and net profit.
+
+🔗 **GitHub:** [https://github.com/snehajalihal/FarmFinance]
+
+### 4. Event Management System
+**Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript
+
+- Implemented user authentication and event registration.
+- Developed an admin dashboard with role-based access.
+- Integrated SQLite for managing event details and user information.
+
+🔗 **GitHub:** [https://github.com/snehajalihal/EventManagementSystem]
 
 ---
 
-# 📫 Connect With Me
+## 📜 Certifications
 
-
-<a href="https://github.com/Harshitha305">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
+- Data Analysis Internship Certificate – Cognifyz Technologies
+- Data Science Internship Certificate – Contriver
+- Data Science for Beginners – Board Infinity
+- Generative AI Certificate – NASSCOM
+- Data Analytics Essentials – Cisco Networking Academy
+- Data Analytics Job Simulation – Deloitte
 
 ---
+
+## 📈 GitHub Statistics
 
 <p align="center">
-
-⭐ Building solutions with Code + Data + AI
-
+  <img src="https://github-readme-stats.vercel.app/api?username=snehajalihal&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehajalihal&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with professionals, learning new technologies and exploring opportunities in Data Analytics.
+
+<p align="center">
+  <a href="mailto:snehaajalihal@gmail.com">Email Me</a> |
+  <a href="https://www.linkedin.com/in/sneha-jalihal-bbba7031a">LinkedIn</a> |
+  <a href="https://sneha-portfolio-chi-vert.vercel.app/">Portfolio</a>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
+
+
+
