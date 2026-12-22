@@ -23,8 +23,7 @@ I'm a 2026 Computer Science Engineering graduate who enjoys turning raw data int
 - 🌱 Strengthening my DSA and analytics skills
 - 📍 Based in Bengaluru, India
 - 🚀 Open to entry-level Data Analyst and Software roles
-- 📩 Email: *tandleharshitha03@gmail.com*
-
+- 📩 Email: [tandleharshitha03@gmail.com](mailto:tandleharshitha03@gmail.com)
 ---
 
 ## 🛠️ Technical Skills
@@ -154,8 +153,8 @@ February 2026 – May 2026
 ## 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=snehajalihal&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehajalihal&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Harshitha305&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitha305&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 ---
