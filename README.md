@@ -119,7 +119,7 @@ February 2026 – May 2026
 - Sellers can add products, manage inventory and view orders.
 - Designed around five MySQL tables with triggers and stored procedures for order dates, stock updates and order lookup.
 
-🔗  **GitHub:** []
+🔗  **GitHub:** [https://github.com/Harshitha305/Pharmacy-Drug-Management.git]
 
 
 ### 5. AI Agent for Windows Vulnerability & Network Scanning
