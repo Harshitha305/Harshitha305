@@ -97,7 +97,7 @@ February 2026 – May 2026
 - Built a Power BI dashboard showing $817.86K revenue and 49,574 pizzas sold.
 - Identified best and worst sellers. Friday had the most orders, and Large pizzas contributed the most sales (45.89%).
 
-🔗  **GitHub** []
+🔗  **GitHub** [https://github.com/Harshitha305/Pizza-Sales-Analysis-SQL-PowerBI.git]
 
 
 ### 3. Plant Disease Detection 
@@ -111,7 +111,18 @@ February 2026 – May 2026
 🔗 **GitHub:** [https://github.com/Harshitha305/Plant-Disease-detection.git]
 
 
-### 4. AI Agent for Windows Vulnerability & Network Scanning
+### 4. Pharmacy Drug Management System
+**Technologies:** Java (JSP), MySQL, HTML, CSS
+
+- Web app for buying and selling medicines, with separate customer and seller logins.
+- Customers can browse products, place orders and view order history.
+- Sellers can add products, manage inventory and view orders.
+- Designed around five MySQL tables with triggers and stored procedures for order dates, stock updates and order lookup.
+
+🔗  **GitHub:** []
+
+
+### 5. AI Agent for Windows Vulnerability & Network Scanning
 *Technologies:* Python, Nmap, psutil, Gemini API
 
 - Developed an AI agent to check Windows systems for security weaknesses.
@@ -122,7 +133,7 @@ February 2026 – May 2026
 🔗 *GitHub:* [https://github.com/Harshitha305/AI-Agent-Based-windows-System.git]
 
 
-### 5. FarmFinance – Farm Financial Management System
+### 6. FarmFinance – Farm Financial Management System
 **Technologies:** React.js, Node.js, Express.js, MySQL, Python, Pandas, NumPy, Matplotlib, SQLAlchemy
 
 - Developed a full-stack application to track farm income, expenses and transactions.
@@ -133,7 +144,7 @@ February 2026 – May 2026
 🔗 **GitHub:** [https://github.com/Harshitha305/Farm-Finance.git]
 
 
-### 6. Canteen Management System
+### 7. Canteen Management System
 *Technologies:* Java, Swing, JDBC, MySQL
 
 - Developed an application to manage food orders and billing.
