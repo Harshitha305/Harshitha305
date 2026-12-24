@@ -89,15 +89,15 @@ February 2026 – May 2026
 🔗 **GitHub:** [https://github.com/Harshitha305/retail-pulse.git]
 
 
-### 2. AI Agent for Windows Vulnerability & Network Scanning
-*Technologies:* Python, Nmap, psutil, Gemini API
+### 2. Pizza Sales Analysis
+*Tecnologies:* SQL Server, Power BI
 
-- Developed an AI agent to check Windows systems for security weaknesses.
-- Scanned the network for open ports and running services.
-- Collected system and process details for analysis.
-- Generated easy-to-read findings with suggested fixes.
-  
-🔗 *GitHub:* [https://github.com/Harshitha305/AI-Agent-Based-windows-System.git]
+- Analyzed 48,620 sales records covering 21,350 orders.
+- Wrote SQL queries using aggregations, filtering, grouping and date functions.
+- Built a Power BI dashboard showing $817.86K revenue and 49,574 pizzas sold.
+- Identified best and worst sellers. Friday had the most orders, and Large pizzas contributed the most sales (45.89%).
+
+🔗  **GitHub** []
 
 
 ### 3. Plant Disease Detection 
@@ -111,7 +111,18 @@ February 2026 – May 2026
 🔗 **GitHub:** [https://github.com/Harshitha305/Plant-Disease-detection.git]
 
 
-### 4. FarmFinance – Farm Financial Management System
+### 4. AI Agent for Windows Vulnerability & Network Scanning
+*Technologies:* Python, Nmap, psutil, Gemini API
+
+- Developed an AI agent to check Windows systems for security weaknesses.
+- Scanned the network for open ports and running services.
+- Collected system and process details for analysis.
+- Generated easy-to-read findings with suggested fixes.
+  
+🔗 *GitHub:* [https://github.com/Harshitha305/AI-Agent-Based-windows-System.git]
+
+
+### 5. FarmFinance – Farm Financial Management System
 **Technologies:** React.js, Node.js, Express.js, MySQL, Python, Pandas, NumPy, Matplotlib, SQLAlchemy
 
 - Developed a full-stack application to track farm income, expenses and transactions.
@@ -122,7 +133,7 @@ February 2026 – May 2026
 🔗 **GitHub:** [https://github.com/Harshitha305/Farm-Finance.git]
 
 
-### 5. Canteen Management System
+### 6. Canteen Management System
 *Technologies:* Java, Swing, JDBC, MySQL
 
 - Developed an application to manage food orders and billing.
